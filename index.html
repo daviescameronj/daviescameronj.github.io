@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cameron J Davies</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Jost:wght@300;400&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --sage: #8a9e8c;
+      --sage-light: #c5d4c7;
+      --sage-dark: #4a5e4c;
+      --warm-white: #f7f5f1;
+      --warm-off: #ede9e3;
+      --ink: #2c2c2a;
+      --ink-muted: #6b6963;
+    }
+
+    html, body {
+      height: 100%;
+    }
+
+    body {
+      background-color: var(--warm-white);
+      color: var(--ink);
+      font-family: 'Jost', sans-serif;
+      font-weight: 300;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 2rem;
+    }
+
+    .container {
+      max-width: 480px;
+      width: 100%;
+      text-align: center;
+    }
+
+    .divider-top {
+      width: 1px;
+      height: 60px;
+      background: var(--sage-light);
+      margin: 0 auto 2.5rem;
+    }
+
+    .name {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 300;
+      font-size: clamp(2.4rem, 6vw, 3.4rem);
+      letter-spacing: 0.04em;
+      color: var(--ink);
+      line-height: 1.1;
+      margin-bottom: 0.3rem;
+    }
+
+    .rule {
+      width: 40px;
+      height: 1px;
+      background: var(--sage);
+      margin: 1.6rem auto;
+    }
+
+    .message {
+      font-family: 'Jost', sans-serif;
+      font-weight: 300;
+      font-size: 0.95rem;
+      color: var(--ink-muted);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      line-height: 1.8;
+      margin-bottom: 2.8rem;
+    }
+
+    .connect-label {
+      font-family: 'Jost', sans-serif;
+      font-weight: 300;
+      font-size: 0.78rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--sage);
+      margin-bottom: 0.7rem;
+    }
+
+    .email-link {
+      display: inline-block;
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 400;
+      font-size: 1.1rem;
+      color: var(--sage-dark);
+      text-decoration: none;
+      letter-spacing: 0.02em;
+      border-bottom: 1px solid var(--sage-light);
+      padding-bottom: 2px;
+      transition: color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .email-link:hover {
+      color: var(--ink);
+      border-color: var(--sage);
+    }
+
+    .divider-bottom {
+      width: 1px;
+      height: 60px;
+      background: var(--sage-light);
+      margin: 2.8rem auto 0;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --warm-white: #1e1e1c;
+        --warm-off: #252523;
+        --ink: #eae8e4;
+        --ink-muted: #a09d98;
+        --sage-light: #4a5e4c;
+        --sage-dark: #9ab89c;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="divider-top" aria-hidden="true"></div>
+
+    <h1 class="name">Cameron J Davies</h1>
+
+    <div class="rule" aria-hidden="true"></div>
+
+    <p class="message">Currently busy raising kids</p>
+
+    <p class="connect-label">Get in touch</p>
+    <a class="email-link" href="mailto:davies.cameronj@live.com">davies.cameronj@live.com</a>
+
+    <div class="divider-bottom" aria-hidden="true"></div>
+  </main>
+</body>
+</html>
